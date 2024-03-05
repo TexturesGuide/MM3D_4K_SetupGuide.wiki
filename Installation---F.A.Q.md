@@ -71,6 +71,8 @@ You likely want to install the [Project Restoration mod](https://restoration.zor
 
 [It’s super easy to install, just follow the instructions here!](https://restoration.zora.re/hd-hud)
 
+You might also want to use the **re-orchestrated soundtrack** mod, which adds custom orchestrated renditions of the in-game music in very high quality! [You can download it for free from here.](https://github.com/TexturesGuide/MM-Re-Orchestrated-Soundtrack/wiki/MM-Re%E2%80%90Orchestrated-Soundtrack-1.5.0a)
+
 
 _If you encounter any issues with the texture pack please post them on Discord!_
  
