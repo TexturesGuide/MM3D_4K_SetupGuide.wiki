@@ -1,0 +1,373 @@
+# Installation Instructions Part 1:
+
+**NO GAME ROM OR GAME FILES ARE INCLUDED WITH THIS TEXTURE PACK. YOU MUST OBTAIN A GAME ROM YOURSELF. DO NOT ASK FOR IT HERE OR ON DISCORD, OR YOU WILL BE MUTED.**
+
+​
+## For Windows users:
+
+There is minimal installation! Simply extract the folder on your desktop (or if that's not possible, preferably on your fastest hard drive), and start the emulator .exe, then get [your own game rom (not included)](https://3ds.hacks.guide/dumping-titles-and-game-cartridges.html) of Zelda: Majora's Mask 3D and load it.
+
+**SEE DISCLAIMER ABOUT EUROPEAN/JAPANESE VERSIONS BELOW!!**
+
+ 
+
+## If you're on Mac or Linux:
+
+Please manually a 3ds emulator for your operating system. Then run the emulator and add your game rom directory so that the game appears in the games list. Next, copy the .PNG files from the load folder inside the user folder in the texture pack directory into the custom textures directory for the game, which you can access by opening up the emulator and right clicking on the game in the games list > "Open Custom Textures Location". Once the files have been copied over, make sure to enable "Load Custom Textures" in the emulator Graphics Settings > Advanced tab, or else the custom textures won't load. IMPORTANT: If you want to bind the bottom touch screen to buttons on your controller, MAKE SURE to enable "Use button mapping" inside of the emulator Controls menu > Motion / Touch..., or else the bottom touch screen won't respond to any button inputs! Start the emulator app then get [your own dumped game rom](https://citra-emu.org/wiki/dumping-game-cartridges/) of Zelda: Majora's Mask 3D and load it. That's it, Enjoy! 
+
+**SEE DISCLAIMER ABOUT EUROPEAN/JAPANESE VERSIONS BELOW!!**
+
+​
+
+## For SteamDeck users:
+
+For SteamDeck users the installation is slightly different, and there are two alternate ways to do it (one is a fair bit simpler than the other):
+
+​
+
+## Method #1- Using RetroDeck:
+[Follow the instructions here](https://github.com/XargonWan/RetroDECK/wiki/Citra%3A-Texture-Packs) on how to install texture packs into RetroDeck (faster and simpler than installing manually) Make sure to disable "Preload custom textures" in the emulator Graphics Settings, or else the game might not start.
+
+ 
+
+## Method #2- The manual method:
+Go into desktop mode. First install a 3ds emulator manually [using something like Flatpak](https://flathub.org/apps/details/org.citra_emu.citra). If you installed the emulator using Flatpak or Emudeck, your emulator directory will be located inside of ~/.var/app/org.citra_emu.citra/data/citra-emu - You must first [right click inside the emulator directory > Menu > Check the box for "Show Hidden Files"](https://i.imgur.com/NsIv3yl.jpg) or else you may not be able to access the emulator folder. This will make it possible to navigate to the necessary emulator folder. The rest of the installation is the same as for Linux/MacOS, which you can find above. Also make sure to disable "Preload custom textures" in the Graphics Settings, or else the game might not start.
+
+**SEE DISCLAIMER ABOUT EUROPEAN/JAPANESE VERSIONS BELOW!!**
+
+​
+
+## For Android users:
+
+The process is very similar to that of Mac and Linux. First download the latest 3ds emulator version apk, install it on your device and try running your game rom in it to make sure everything is working before installing the texture pack itself. Next, download the 1080p version of the texture pack on your device (the 4K version might not work on some android devices) and extract it using any .zip unarchival app (some android versions have this feature built in, whilst some require a third party app to unzip .zip files). Once that is done, open the texture pack folder and navigate to the user > load > textures folder.
+
+Next, copy the folder called "0004000000125500" to this location on your device; Internal Storage/citra-emu/load/textures
+
+​
+
+Now finally, enable the "Load Custom Textures" option inside the emulator Graphics Settings. Then set the "Internal Resolution" in the Graphics Settings to a higher value than the default 1x (start with 2x and increase from there, if it starts to lag lower the internal resolution again). Also make sure to disable "Preload custom textures" in the emulator Graphics Settings, or else the game might not start. Then start the game. It should say "4K" on the title screen, that's how you know it's working. If you are playing the European or Japanese version of the game, follow the last bit of instructions below as well. Enjoy!
+
+**SEE DISCLAIMER ABOUT EUROPEAN/JAPANESE VERSIONS BELOW!**
+
+​
+
+**IMPORTANT DISCLAIMER FOR EUROPEAN AND JAPANESE GAME VERSION USERS:**
+
+**If you are playing the European (PAL) version of the game, you MUST rename the folder from 0004000000125500 to 0004000000125600 or else the custom textures won't display!**
+
+Rename the folder to **00040000000D6E00** instead **_if_** you're playing the Japanese version.
+
+​
+
+# Installation Instructions Part 2:
+
+**(Optional but highly recommended)**
+
+ 
+
+You likely want to install the [Project Restoration mod](https://restoration.zora.re/), which fixes a lot of the problems with the 3DS remake and adds a bunch of quality of life features, which makes this the best version available by far in my opinion.
+
+[It’s super easy to install, just follow the instructions here!](https://restoration.zora.re/hd-hud)
+
+
+_If you encounter any issues with the texture pack please post them on Discord!_
+ 
+
+Enjoy!
+
+​
+## How do I get the game rom?
+
+No game files are distributed with this texture pack, since that would be illegal. You need to get the game rom yourself. The only legal way is to dump the game yourself from your own 3DS or 2DS console.
+
+[Information on how to dump your own game rom legally can be found here.](https://3ds.hacks.guide/dumping-titles-and-game-cartridges.html)
+
+
+# Troubleshooting & Frequently Asked Questions (F.A.Q):
+​
+## The game crashes on startup! ("A fatal error occured" or something similar to that)
+
+This can occur for various reasons:
+
+Generally, this error is most often caused by the save data folder being located too far into other folders, causing the character limit in Windows to get exceeded when the game is trying to load or save data. Try moving the whole texture pack folder out onto your desktop or some other folder close to the root drive and see if that fixes the issue!
+
+If that doesn't fix the problem, or if you're not on Windows, and if you have the [Project Restoration mod](https://restoration.zora.re/) installed, try removing it and see if that fixes it. If it does fix it, try installing a different version of the mod and make sure that it is compatible with your game rom. If you're not sure, [read the mod instructions](https://restoration.zora.re/hd-hud) carefully again and re-install the mod.
+
+* Check if “Preload Custom Textures” is enabled. If it is, try disabling it.
+
+* If you’re using an NVIDIA Graphics Card, try updating your Graphics Card drivers through NVIDIA GeForce Experience.
+
+* Try lowering the internal resolution in the Graphics Settings in the emulator.
+
+* Try disabling “Load Custom Textures” in the Graphics Settings. If this solves your problem, please get in contact with me either through [Patreon Private Messages](https://www.patreon.com/henrikomagnifico) or on [Discord](https://discord.gg/henriko-magnifico-official-discord-246959068298608640).
+
+* If nothing else works, please get in contact with me (see above!)
+
+​
+
+## Why is the game crashing / freezing on startup or after a while?
+
+The most likely reason is because you have "Preload Custom Textures" enabled in the Graphics Settings. This feature is known to be unstable at times and can cause issues like freezing and crashes. Try disabling this feature if it's enabled and see if this fixes the problem.
+
+​
+
+## The shaders never finish compiling!
+
+This is because ReShade does not yet properly support the "Seperate Windows" feature in the emulator, so unfortunately you are not yet able to use both ReShade and the seperate windows feature at the same time. Either disable / remove ReShade (delete the opengl32.dll file in the texture pack folder) or disable seperate windows in the emulator to fix the issue.
+
+​
+
+## How do I get motion controls / gyro for aiming?
+
+The emulator supports gyro input and you can use it for aiming and so on, it's highly recommended! To enable it, you can use something like [DS4Windows](https://ds4-windows.com/) (if you are using a PS4 or PS5 controller) or [BetterJoyForCemu](https://github.com/Davidobot/BetterJoy/releases/tag/v7.1) (if you are using a Switch Joy-Con or Pro Controller) to enable a "UDP Server" (this option can be found inside the settings of DS4Windows, whilst BetterJoy already has this option enabled by default when you start the program. Just make sure it's running!). Simply enable it inside of DS4Windows in the "Settings" tab and then inside of the emulator Input Settings, click on "Motion / Touch..." and set the Motion Provider to CemuhookUDP. Then enter the appropriate port in the Port: section in the same window and click on "Test" to see if it worked. If it says "Success", it should work in-game! [See this screenshot for more details.](https://i.imgur.com/ZhyeKQa.png)
+
+​
+
+## Some textures are looking really weird / being replaced with other textures!
+
+This is a known issue and is likely the result of a bug in emulator where custom textures don't load in at the correct locations if the amount of free memory is running low. The fix is surprisingly simple, just disable "Linear Filtering" inside of the emulator Graphics Settings and restart the game. Keep in mind that you should refrain from loading save states frequently, since it's prone to make the bug appear more frequently. You should only save and load the game through the in-game save system, if possible.
+
+​
+
+## Why is my game lagging a lot, even though my hardware should be enough? (I have an AMD graphics card/GPU)
+
+This is likely the result of AMD's poor OpenGL drivers for windows that's causing the issues. Try disabling Hardware Shaders in Emulation>Configuration>Graphics>Advanced Tab and see if that makes an improvement!
+
+​
+
+## My game is crashing at seemingly random instances / when entering a new scene or area!
+
+This is usually caused by your graphics card not supporting OpenGL 3.3, possibly due to outdated graphics drivers, or a corrupt disk shader cache. It can be fixed by simply opening up the emulator Graphics settings, go to the "Advanced" tab and uncheck "Use Disk Shader Cache". Next, go to the "Enhancements" tab in the emulator Graphics settings and set the active Post-Processing Shader to "none (builtin)".
+
+​
+
+## Why is the game freezing / hanging at the part in the beginning where Skull Kid steals Epona?
+
+This is the result of an incompatibility between your game version and the version of the Project Restoration mod you have installed. Try uninstalling and installing a different version of the Project Restoration mod until it works! Also, remember to install the "[HD HUD](https://restoration.zora.re/hd-hud)" version of the mod, and not the regular version.
+
+## Changelog:
+
+2.0.0 (2024-01-01):
+
+300+ new textures, covering most areas of the game. The largest update to the texture pack, so far!
+
+It now uses the new custom texture format implemented by emulator developers, which is much more flexible and performant than the old system, and which supports many cool new features (including mip mapping, normal maps and more)
+
+It also now uses Vulkan as the default graphics backend, which brings it's own set of improvements. OpenGL is still available, but Vulkan will be the recommended backend moving forward.
+
+Quality and consistency has been greatly improved across the board.
+
+Further improved Japanese translation textures thanks to work by Tomoki Sato ("LINK")!
+
+Updated ReShade to their latest version
+
+Updated Shader presets (Henriko Ultra 8.0 and N64 Style 3.0)
+
+Many miscellaneous changes and improvements
+
+​
+
+1.7.0 (2023-07-01):
+
+80+ new textures, with a primary focus on Clock Town, Snowhead and The Great Bay.
+
+Various user interface upgrades, including updated character portraits for many characters.
+
+Several new character textures for NPCs
+
+Improved Japanese translation textures thanks to work by Tomoki Sato ("LINK")!
+
+Updated ReShade to their latest version
+
+Updated Shader presets (Henriko Ultra 7.0)
+
+And many bug fixes, some crash fixes, optimizations and minor changes...
+
+​
+
+1.6.0 (2023-02-01):
+
+170+ new textures! Many of which are completely remade from scratch. This includes both environment textures such as the ground, walls, stone tiles and bricks, wooden panels etc. It also includes many new interior textures, completely overhauling several locations such as the Trading Shop, Stock-Pot Inn and Mayor's Office in Clock Town. There are also new foliage textures, as well as enhanced textures for Link and his various accessories. Like previous updates, it helps it all comes together really nicely and makes the whole pack feel a lot more polished and complete.
+
+Improved Japanese translation textures thanks to work by Tomoki Sato ("LINK")!
+
+Updated ReShade (fixes many problems!)
+
+Updated Shader presets (Henriko Ultra 6.0 and N64 Style 2.0!)
+
+Absolutely crazy file size optimization gains! (Reducing the overall file sizes of the pack by a mind-blowing 250%!)
+
+And many bug fixes, some crash fixes, optimizations and minor changes...
+
+​
+
+1.5.0 (2022-05-01):
+
+300+ new textures! This update is the largest update ever to the texture pack and includes textures covering several areas, with a primary focus on Clock Town and the surrounding areas, character textures, user-interface upgrades and more! -It's a massive upgrade over the previous version!
+
+New title screen textures + custom 3D render!
+
+4 more songs from the Re-Orchestrated Project! (Optional)
+
+Bug fixes, optimizations and minor changes.
+
+​
+
+1.4.0 (2022-03-01):
+
+70+ new textures! This includes both environment textures like cliffs and grass in and around the Great Bay and Snowhead, new foliage textures, new textures for pressure switches and most notably all new textures for large parts of Ikana Canyon and Stone Tower.
+
+9 more songs from the Re-Orchestrated Project! (Optional)
+
+Many bug fixes and minor changes
+
+Improved default controller profiles
+
+​
+
+1.3.1 (2021-08-16):
+
+100+ new textures! (Many of these have been made completely from scratch, including walls, tree trunks, mossy ground, plants, leaves and more!)
+
+Many miscellaneous textures including doors, stained glass, torches, statues, bridges, fence posts, clay pots, Majora's Mask itself and many more.
+
+More songs from the Re-Orchestarted projects! Over 10 songs are now part of the pack, including the middle boss theme, Kotake & Koume's theme, Wagon to Town, several sound effects like the "item get" sound effect and the "heart piece" sound effects and more. Many more songs are getting added in future updates, so stay tuned! And of course, if you just want to listen to the Re-Orchestrated soundtrack [you can always find it on the most popular streaming services like Spotify, Apple Music, YouTube Music etc.](https://open.spotify.com/playlist/4nFSYN6IlH2FHR2sIyY448)
+
+Fully automated installation (and uninstallation) of both Project Restoration and the Re-Orchestrated Soundtrack!
+
+​
+
+1.3.0 (2021-04-16):
+
+The largest update yet!
+
+Over 320 new 4K textures, with many made completely from scratch!
+
+Textures covering previously neglected areas like the Great Bay, Clock Town sewers. Romani Ranch etc. have received complete makeovers!
+
+7 custom re-orchestrated songs are now included as part of the game soundtrack in-game by default, orchestrated by myself! These songs are part of the [Zelda: Majora's Mask Re-Orchestrated Project](https://www.youtube.com/watch?v=r1dw1_2r_-M&t=3s) and will eventually cover all the songs in the game, all 50 of the major tracks! [You can find more information about the project here.](https://www.youtube.com/watch?v=r1dw1_2r_-M&t=3s)
+
+!Improved user interface quality, with large parts of the UI being remade from scratch in 4K!
+
+Updated shaders and tone mapping
+
+Anti Aliasing!
+
+Improved depth buffer support, now works on all monitor resolutions (instructions are included for more details, please [watch the video on how to use the depth buffer effects in OOT3D4K here-](https://www.youtube.com/watch?v=lUvOt3O8-2U&t=3s) it works the same in MM3D4K!)
+
+Simplified installation for MacOS + much improved installation instructions
+
+Optimized performance and stability
+
+​
+
+1.2a (2020-12-26):
+
+Fixed an issue where some textures wouldn't display properly.
+
+Updated the default configuration to work with more kinds of setups.
+
+Updated the font for other languages than English.
+
+Changed the controller scheme to be more comfortable.
+
+​
+
+1.2 (2020-12-20):
+
+This update is the largest update made to the texture pack so far and includes over 300 new 4K textures.
+
+An updated user interface and crystal clear custom text for all messages in the game.
+
+This update is also the first version to implement ReShade support which means there are nice new visual enhancements present like bloom, tone mapping and coming soon; ambient occlusion, depth of field and even ray traced global illumination!
+
+The installation process has also been vastly simplified and is now close to one-click-and-play, with minimal effort required of the player to set it up and start playing.
+
+This version also supports the Project Restoration mod, which reverts some of the annoying changes made in the 3DS remake to ensure you get to experience Majora’s Mask the best way possible! The ReShade feature is still a work-in-progress and is in the alpha stages still. This means there are a few workarounds and it’s not perfect by any means. Please let me know of any issues you experience while using ReShade in Majora’s Mask 3D!
+
+Other changes include updated UI elements like the various action prompts that appear on the screen in the bottom right corner, an improved controller scheme, various optimizations and more.
+
+​
+
+1.1.1 (2020-05-21):
+
+Over 200 new textures!
+
+New textures for the following:
+
+Gyorg
+
+The Giant Turtle
+
+The Giants
+
+Odolwa
+
+Trees and wood
+
+Many characters
+
+Various masks, like the Bremen Mask and theMask of Truth
+
+Chickens
+
+Deku Plants
+
+Clover
+
+Tall Grass
+
+Vines
+
+Bark
+
+Snowy Trees
+
+Skull Kid Clothes
+
+Rock and Brick Walls
+
+Doors
+… and many more!
+
+​
+
+1.1.0 (2020-04-27):
+
+Over 500 new textures! Massive release.
+
+New 4K option added, doubled resolution! (Warning: Large file size, 11.7GB!)
+
+Fixed the infamous corruption bug once and for all.
+
+New textures for the following:
+
+Many types of grass, flowers, weeds
+
+Trees, leaves and bushes
+
+Different types of wood, logs, bark, sticks and planks
+
+Various kinds of bricks, stone walls, murals
+
+Rocks, cliff walls
+
+Paths, gravel, dirt
+
+Grass, moss
+
+Skin texture (on NPCs)
+
+Improved player textures (Hylian, Deku, Goron and Zora form)
+
+Misc. items (feather and quill, wall mounted masks, carpet, player masks)
+
+HD title screen
+
+HD text (now in 4K!)
+
+​
+
+1.0 (2019-11-27):
+
+ Initial release.
