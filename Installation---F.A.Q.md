@@ -1,3 +1,5 @@
+## [Video Preview](https://www.youtube.com/watch?v=nqkb1kAnqX0)
+
 # Installation Instructions Part 1:
 
 **NO GAME ROM OR GAME FILES ARE INCLUDED WITH THIS TEXTURE PACK. YOU MUST OBTAIN A GAME ROM YOURSELF. DO NOT ASK FOR IT HERE OR ON DISCORD, OR YOU WILL BE MUTED.**
