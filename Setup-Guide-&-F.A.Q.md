@@ -54,6 +54,10 @@ You likely want to install the [Project Restoration mod](https://restoration.zor
 
 You might also want to use the **re-orchestrated soundtrack** mod, which adds custom orchestrated renditions of the in-game music in very high quality! [You can download it for free from here.](https://github.com/TexturesGuide/MM-Re-Orchestrated-Soundtrack/wiki/MM-Re%E2%80%90Orchestrated-Soundtrack-1.5.0a)
 
+## ​​Set a custom emulator icon (highly recommended):
+
+You can easily replace the icon of any program you wish using a freeware tool called [ResourceHacker](https://www.angusj.com/resourcehacker/). It's old, and the website feels a bit sketchy, but the tool is clean and works really well. Simple start the tool and load the .exe you want to replace the icon for inside the tool, then navigate to the "Icon" folder, and right click the icon in the list (or several, if there are multiple). Select "replace icon" and select the icon (.ico, you can convert a .png into a .ico file for free using a plethora of free online tools out there) on your PC you want to use. Then save! Just because I'm cool like that, [here's an icon I've made myself you can use which has an appropriate theme](https://drive.google.com/drive/folders/17flbmD-ttUo0F6nMRs5yypOXp8Qa25Wy?usp=sharing).
+
 
 _If you encounter any issues with the texture pack please post them on Discord!_
  
@@ -86,10 +90,6 @@ If that doesn't fix the problem, or if you're not on Windows, and if you have th
 
 * If nothing else works, please get in contact with me (see above!)
 
-
-​​## Set a custom emulator icon (highly recommended):
-
-You can easily replace the icon of any program you wish using a freeware tool called [ResourceHacker](https://www.angusj.com/resourcehacker/). It's old, and the website feels a bit sketchy, but the tool is clean and works really well. Simple start the tool and load the .exe you want to replace the icon for inside the tool, then navigate to the "Icon" folder, and right click the icon in the list (or several, if there are multiple). Select "replace icon" and select the icon (.ico, you can convert a .png into a .ico file for free using a plethora of free online tools out there) on your PC you want to use. Then save! Just because I'm cool like that, [here's an icon I've made myself you can use which has an appropriate theme](https://drive.google.com/drive/folders/17flbmD-ttUo0F6nMRs5yypOXp8Qa25Wy?usp=sharing).
 
 ## Why is the game crashing / freezing on startup or after a while?
 
