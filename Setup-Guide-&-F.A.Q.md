@@ -65,7 +65,7 @@ _If you encounter any issues with the texture pack please post them on Discord!_
 Enjoy!
 
 ## Optional - 60 FPS Support:
-There is no way to get native 60 fps currently. However, its very easy to get interpolated 60 fps using Frame Generation, which will work on pretty much any AMD and NVIDIA GPU-equipped PC. There might be free tools out there that do this, but this paid tool is one that has been confirmed to work so far. You can download it from here [https://store.steampowered.com/app/993090/Lossless_Scaling/](https://store.steampowered.com/app/993090/Lossless_Scaling/)) and enable the Frame Generation option inside of the program. That's it!
+There is no way to get native 60 fps currently. However, its very easy to get interpolated 60 fps using Frame Generation, which will work on pretty much any AMD and NVIDIA GPU-equipped PC. There might be free tools out there that do this, but this paid tool is one that has been confirmed to work so far. You can download it from here [https://store.steampowered.com/app/993090/Lossless_Scaling/](https://store.steampowered.com/app/993090/Lossless_Scaling/)) and enable the Frame Generation option inside of the program. That's it! (More information about this can be found in the F.A.Q section down below)
 ​
 ## How do I get the game rom?
 
@@ -91,6 +91,19 @@ If that doesn't fix the problem, or if you're not on Windows, and if you have th
 * Try disabling “Load Custom Textures” in the Graphics Settings. If this solves your problem, please get in contact with me either through [Patreon Private Messages](https://www.patreon.com/henrikomagnifico) or on [Discord](https://discord.gg/henriko-magnifico-official-discord-246959068298608640).
 
 * If nothing else works, please get in contact with me (see above!)
+
+## How do I set up 60 FPS?
+
+It is possible to display at 60 & 120 fps using [Lossless Scaling](https://store.steampowered.com/app/993090/Lossless_Scaling/), a tool which can be bought on Steam (I'm not sponsored by them, but I like the tool). It can interpolate frames in-game to give the appearance of 60 fps or higher, without any of the drawbacks of a cheat code or patch. **There will be NO game breaking bugs or glitches using lossless scaling, as it's only active a post processing effect.**
+
+**Here is some important information about using Lossless Scaling to get higher FPS:**
+
+* **Artifacts may appear** when there is lots of sudden camera movements on screen.
+* **The tool costs $6.99 on Steam** (a price worth paying in my opinion, since it works for any game)
+* It is **only available on Windows**, and does not work on Linux or MacOS currently.
+* **A somewhat modern GPU is required**, preferably an RTX or recent AMD GPU.
+
+Whether or not it's worth getting is for you to decide! Of course, playing the game in it's intended frame rate is a perfectly good experience as well, so don't feel forced to use this tool to have a good time.
 
 
 ## Why is the game crashing / freezing on startup or after a while?
