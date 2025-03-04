@@ -93,7 +93,7 @@ It is highly recommended that you install Reshade (The Vulkan version), since it
 
 > To install Reshade Vulkan, double click the included ReShade_Setup_Addon.exe and select your 3ds emulator .exe, wherever you have installed it. Then click "Next".
 
-> Then, select "Vulkan" in the list of rendering APIs. OpenGL or DirectX will not work, as Citra uses Vulkan for it's rendering.
+> Then, select "Vulkan" in the list of rendering APIs. OpenGL or DirectX will not work, as the emulators use Vulkan for their rendering.
 
 > Click "Next" on the next pages and let it download and install the necessary shaders. This should only take a few seconds.
 
