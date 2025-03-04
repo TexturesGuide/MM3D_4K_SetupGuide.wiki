@@ -85,6 +85,28 @@ Enjoy!
 
 ## Optional - 60 FPS Support:
 There is no way to get native 60 fps currently. However, its very easy to get interpolated 60 fps using Frame Generation, which will work on pretty much any AMD and NVIDIA GPU-equipped PC. There might be free tools out there that do this, but this paid tool is one that has been confirmed to work so far. You can download it from here [https://store.steampowered.com/app/993090/Lossless_Scaling/](https://store.steampowered.com/app/993090/Lossless_Scaling/)) and enable the Frame Generation option inside of the program. That's it! (More information about this can be found in the F.A.Q section down below)
+
+## Optional - Install ReShade for advanced post processing and effects:
+It is highly recommended that you install Reshade (The Vulkan version), since it will allow for much improved customisation and further improved visuals and post processing in the game.
+
+**>>>>> WHATEVER YOU DO: DO NOT UPDATE RESHADE, EVEN WHEN IT ASKS YOU TO. THINGS WILL DEFINITELY BREAK IF YOU DO! <<<<<<<<<<**
+
+> To install Reshade Vulkan, double click the included ReShade_Setup_Addon.exe and select your 3ds emulator .exe, wherever you have installed it. Then click "Next".
+
+> Then, select "Vulkan" in the list of rendering APIs. OpenGL or DirectX will not work, as Citra uses Vulkan for it's rendering.
+
+> Click "Next" on the next pages and let it download and install the necessary shaders. This should only take a few seconds.
+
+> Once it's done, click "Finish" and restart your emulator emulator. That's all you need to do!
+- A "Reshade Press 8 to Configure Reshade" popup should appear in the top left corner when you start the game, that's how you know it's working. If pressing "8" does nothing, then it means Reshade has not been installed properly or its missing the preset configs included with the pack (Reshade.ini).
+
+> With Reshade installed, you can press "8" on your keyboard at any time to open up the Reshade menu. There you can customise the look of the game to your heart's content!
+
+> You can check / uncheck shaders in the list of available shaders in the "Home" tab. You can also select one of several included presets at the top, including one that looks 
+> more like the original N64 version.
+- By default, this will be the "HenrikoMagnifico_Ultra" shader preset.
+
+> To edit specific shader parameters, you MUST disable "Performance Mode" in the bottom right corner of the Reshade menu. This will have a slight impact on performance, but it will let you customise every shader individually.
 ​
 ## How do I get the game rom?
 
