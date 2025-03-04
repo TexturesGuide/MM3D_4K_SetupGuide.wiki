@@ -89,6 +89,8 @@ There is no way to get native 60 fps currently. However, its very easy to get in
 ## Optional - Install ReShade for advanced post processing and effects:
 It is highly recommended that you install Reshade (The Vulkan version), since it will allow for much improved customisation and further improved visuals and post processing in the game.
 
+**NOTE: ReShade does NOT currently work if you have an AMD Graphics Card and you select the "Vulkan" version when installing due to a driver bug. You MUST select "DirectX 12" when installing ReShade if you're on AMD, or else it will crash on startup.**
+
 **>>>>> WHATEVER YOU DO: DO NOT UPDATE RESHADE, EVEN WHEN IT ASKS YOU TO. THINGS WILL DEFINITELY BREAK IF YOU DO! <<<<<<<<<<**
 
 > To install Reshade Vulkan, double click the included ReShade_Setup_Addon.exe and select your 3ds emulator .exe, wherever you have installed it. Then click "Next".
