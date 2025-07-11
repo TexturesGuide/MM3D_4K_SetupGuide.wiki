@@ -87,7 +87,7 @@ Enjoy!
 There is no way to get native 60 fps currently. However, its very easy to get interpolated 60 fps using Frame Generation, which will work on pretty much any AMD and NVIDIA GPU-equipped PC. There might be free tools out there that do this, but this paid tool is one that has been confirmed to work so far. You can download it from here [https://store.steampowered.com/app/993090/Lossless_Scaling/](https://store.steampowered.com/app/993090/Lossless_Scaling/)) and enable the Frame Generation option inside of the program. That's it! (More information about this can be found in the F.A.Q section down below)
 
 ## Optional - Install ReShade for advanced post processing and effects:
-It is highly recommended that you install Reshade (The Vulkan version), since it will allow for much improved customisation and further improved visuals and post processing in the game.
+It is highly recommended that you install Reshade (The Vulkan version), since it will allow for much improved customization and further improved visuals and post processing in the game.
 
 **NOTE: ReShade does NOT currently work if you have an AMD Graphics Card and you select the "Vulkan" version when installing due to a driver bug. You MUST select "DirectX 12" when installing ReShade if you're on AMD, or else it will crash on startup.**
 
@@ -150,7 +150,7 @@ It is possible to display at 60 & 120 fps using [Lossless Scaling](https://store
 
 Whether or not it's worth getting is for you to decide! Of course, playing the game in it's intended frame rate is a perfectly good experience as well, so don't feel forced to use this tool to have a good time.
 
-_Recommended settings in Lossless Scaling:_ [https://i.imgur.com/OOPonnc.png](https://i.imgur.com/OOPonnc.png)
+_Recommended settings in Lossless Scaling:_ [https://i.imgur.com/OsiagRd.png](https://i.imgur.com/OsiagRd.png)
 
 **When Lossless Scaling is started, make sure that the "Scale" button is pressed and says "Upscaling" (when you press it it'll count down from 5 to 0, then start the effect).**
 
