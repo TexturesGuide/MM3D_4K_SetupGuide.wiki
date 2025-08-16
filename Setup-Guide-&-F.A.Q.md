@@ -18,7 +18,6 @@ You can tell which version you're using by the folder name of your custom textur
 _[Emulator Directory]/Load/Textures/0004000000125X00/pack.json_
 
 Here is a screenshot of the correct folder structure on Windows:
-![](
 ![](https://i.imgur.com/pyVshXN.png)
 
 3. Once the files have been copied over, make sure to enable "**Load Custom Textures**" in the **Graphics Settings > Advanced tab**, or else the custom textures won't load.
